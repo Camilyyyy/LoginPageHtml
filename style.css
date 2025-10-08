@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 0px;
+    grid-auto-rows: minmax(100vh, auto);
+}
+
+.one{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    grid-column: 1/2;
+    background-color: #f34884;
+}
+
+.two{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    grid-column: 2/2;
+    background-color: #ffffff;
+}
